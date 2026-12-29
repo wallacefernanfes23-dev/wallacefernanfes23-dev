@@ -14,6 +14,9 @@ Meu foco de estudos é construir uma base sólida em coleta, organização e an�
 
 ## Projetos em destaque
 
+### [ETL de Cotações com Python e SQLite](https://github.com/wallacefernanfes23-dev/etl-cotacoes-sqlite)
+Pipeline de ETL que coleta cotações de dólar, euro e Bitcoin em uma API pública, valida e transforma os dados e salva o histórico em SQLite, com consultas SQL e testes automatizados.
+
 ### [CoinGecko Bitcoin ETL](https://github.com/wallacefernanfes23-dev/coingecko-bitcoin-etl)
 Pipeline de ETL em Python que consulta a cotação do Bitcoin na API da CoinGecko, organiza os dados com Pandas e salva o histórico em CSV.
 
